@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    @foreach ($projects as $project)
+            <ul>
+                <li>{{ $project->project_code }}</li>
+                <li>{{ $project->name }}</li>
+               <li>
+                    <a href="{{ route('projects.show', $project) }}">Detailweergave</a>
+</li>
+</ul>
+        @endforeach
+</body>
+</html>
