@@ -18,11 +18,18 @@
                     Project bewerken
 </a>
                 </li>
+                <form action="{{ route('projects.destroy', $project->id) }}" method="POST">
+    @csrf
+    @method('DELETE')
+    <button type="submit">Project verwijderen</button>
+</form>
                
 </ul>
         @endforeach
         <a href="{{ route('projects.create') }}" >
                     Project toevoegen
 </a>
+
+
 </body>
 </html>

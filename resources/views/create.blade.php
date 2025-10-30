@@ -37,5 +37,8 @@
 
         <button type="submit">Opslaan</button>
     </form>
+    <a href="{{ route('projects.index') }}" >
+                    Terug
+</a>
 </body>
 </html>

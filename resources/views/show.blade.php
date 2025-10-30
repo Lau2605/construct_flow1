@@ -12,5 +12,8 @@
         <li>Status: {{ ucfirst($project->status) }}</li>
         <li>Startdatum: {{ $project->start_date }}</li>
     </ul>
+    <a href="{{ route('projects.index') }}" >
+                    Terug
+</a>
 </body>
 </html>

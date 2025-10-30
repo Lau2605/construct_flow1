@@ -91,5 +91,8 @@ class ProjectController extends Controller
     public function destroy(string $id)
     {
         //
+        $project = \App\Models\Project::findOrFail($id);
+        $project->delete();
+        return redirect()->route('projects.index');
     }
 }
