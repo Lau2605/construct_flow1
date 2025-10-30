@@ -38,6 +38,8 @@ class ProjectController extends Controller
         'start_date' => $request->start_date,
     ]);
 
+
+
     // Terug naar de lijst
     return redirect()->route('projects.index');
     }
@@ -58,7 +60,12 @@ class ProjectController extends Controller
     public function edit(string $id)
     {
         //
+        
+
+        $project = \App\Models\Project::findOrFail($id);
+    return view('edit', compact('project'));
     }
+    
 
     /**
      * Update the specified resource in storage.
@@ -66,6 +73,16 @@ class ProjectController extends Controller
     public function update(Request $request, string $id)
     {
         //
+        $project = \App\Models\Project::findOrFail($id);
+
+        $project->update([
+        'project_code' => $request->project_code,
+        'name' => $request->name,
+        'status' => $request->status,
+        'start_date' => $request->start_date,
+    ]);
+
+    return redirect()->route('projects.index');
     }
 
     /**

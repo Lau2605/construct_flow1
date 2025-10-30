@@ -14,11 +14,15 @@
                     <a href="{{ route('projects.show', $project) }}">Detailweergave</a>
                 </li>
                 <li>
-                    <a href="{{ route('projects.create') }}" >
-                    Project toevoegen
+                     <a href=" {{ route('projects.edit', [$project]) }}" >
+                    Project bewerken
 </a>
                 </li>
+               
 </ul>
         @endforeach
+        <a href="{{ route('projects.create') }}" >
+                    Project toevoegen
+</a>
 </body>
 </html>
