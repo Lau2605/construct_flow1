@@ -17,6 +17,7 @@ return new class extends Migration
             $table->string('name');
             $table->enum('status',['planned', 'active', 'on_hold', 'completed', 'cancelled']);
             $table->date('start_date');
+            $table->timestamps();
         });
     }
     

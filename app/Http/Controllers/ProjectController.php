@@ -22,6 +22,7 @@ class ProjectController extends Controller
     public function create()
     {
         //
+        return view('create');
     }
 
     /**
@@ -30,6 +31,15 @@ class ProjectController extends Controller
     public function store(Request $request)
     {
         //
+     \App\Models\Project::create([
+        'project_code' => $request->project_code,
+        'name' => $request->name,
+        'status' => $request->status,
+        'start_date' => $request->start_date,
+    ]);
+
+    // Terug naar de lijst
+    return redirect()->route('projects.index');
     }
 
     /**

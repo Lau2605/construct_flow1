@@ -10,9 +10,14 @@
             <ul>
                 <li>{{ $project->project_code }}</li>
                 <li>{{ $project->name }}</li>
-               <li>
+                <li>
                     <a href="{{ route('projects.show', $project) }}">Detailweergave</a>
-</li>
+                </li>
+                <li>
+                    <a href="{{ route('projects.create') }}" >
+                    Project toevoegen
+</a>
+                </li>
 </ul>
         @endforeach
 </body>
